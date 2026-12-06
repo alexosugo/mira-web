@@ -31,4 +31,3 @@ describe('validateEmail', () => {
     expect(validateEmail('')).toBe(false);
   });
 });
-
