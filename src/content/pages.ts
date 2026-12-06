@@ -1124,7 +1124,7 @@ export const PAGES: Record<string, PageContent> = {
     hero: {
       h1: 'Privacy Policy',
       intro:
-        'Sellogram uses shop and customer information to answer Instagram DMs, build carts, hand conversations back to the owner, and support the account. These terms stay plain because trust is the product.',
+        'Sellogram uses shop and customer information to manage Instagram DMs and post comments, build carts, hand conversations back to the owner, and support the account.',
       primaryCta: talkCta,
     },
     sections: [
@@ -1146,9 +1146,18 @@ export const PAGES: Record<string, PageContent> = {
       },
       {
         kind: 'legal',
+        heading: 'Information Sellogram processes from Instagram comments',
+        paragraphs: [
+          "When a shop connects its Instagram Business account, Sellogram retrieves and stores comments and replies on the shop's posts. These records can include comment text, comment and post IDs, usernames, account IDs, timestamps, and moderation status.",
+          "Sellogram uses this information to show comments on the correct post and let the shop publish public comments, reply, replace its own comments, or delete comments through Instagram's API.",
+          'Comments and replies published from Sellogram appear on Instagram. Replacing a comment deletes the original and its replies, then publishes the new text as a new comment. The shop confirms replacements and deletions before they run.',
+        ],
+      },
+      {
+        kind: 'legal',
         heading: 'How Sellogram uses information',
         paragraphs: [
-          'Sellogram uses information to run the service, answer DMs, keep catalog replies accurate, send handoffs, provide support, improve setup quality, prevent misuse, and manage billing.',
+          'Sellogram uses information to run the service, answer DMs, manage public post comments, keep catalog replies accurate, send handoffs, provide support, improve setup quality, prevent misuse, and manage billing.',
           'Sellogram does not sell shop or customer DM information. Sellogram must not be used to collect sensitive customer information that is not needed to answer the shop conversation.',
         ],
       },
